@@ -7,8 +7,8 @@ export const products: Product[] = [
     category: 'Vajilla',
     shortDescription: 'Plato de diseño moderno con acabado premium y geometría precisa.',
     modelUrl: '/assets/models/plato_3d_1.glb',
-    previewImage: 'https://images.unsplash.com/photo-1603199766980-6d8e8f58f320?w=600&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1603199766980-6d8e8f58f320?w=1400&q=80',
+    previewImage: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=600&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=1400&q=80',
     featured: true,
     hotspots: [
       {
@@ -43,7 +43,8 @@ export const products: Product[] = [
     category: 'Vajilla',
     shortDescription: 'Plato de edición especial con relieve decorativo y acabado mate.',
     modelUrl: '/assets/models/plato_3d_3.glb',
-    previewImage: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+    previewImage: 'https://images.unsplash.com/photo-1584346133934-a3afd2a33f79?w=600&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1584346133934-a3afd2a33f79?w=1400&q=80',
     featured: false,
     hotspots: [
       {
